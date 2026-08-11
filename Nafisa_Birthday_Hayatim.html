@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Nafisa</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,serif;background:#fff0f6;color:#4b2335}
+body{overflow-x:hidden}
+.bg{position:fixed;inset:0;background:radial-gradient(circle at 15% 10%,rgba(255,170,210,.55),transparent 28%),radial-gradient(circle at 85% 75%,rgba(255,120,180,.38),transparent 30%),linear-gradient(135deg,#fff7fb,#ffddea 48%,#fff0f7);z-index:-2}
+.stars{position:fixed;inset:0;z-index:-1;opacity:.7;background-image:
+ radial-gradient(circle,rgba(255,220,170,.9) 0 1px,transparent 1.5px);
+ background-size:83px 91px;animation:drift 18s linear infinite}
+@keyframes drift{to{transform:translateY(90px)}}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:34px 14px}
+.card{width:min(980px,100%);border:1px solid rgba(255,205,150,.35);border-radius:28px;
+ background:rgba(255,255,255,.72);box-shadow:0 30px 100px rgba(0,0,0,.6),0 0 60px rgba(255,120,170,.08);
+ padding:34px 20px 28px;backdrop-filter:blur(8px)}
+.kicker{text-align:center;letter-spacing:5px;font-size:12px;color:#b84f7d;text-transform:uppercase}
+h1{text-align:center;margin:16px 0 2px;font-size:clamp(42px,9vw,82px);font-weight:400;
+ color:#d94f91;text-shadow:0 0 18px rgba(255,190,110,.5)}
+.name{text-align:center;font-size:clamp(30px,6vw,56px);font-style:italic;color:#8f3f68}
+.subtitle{text-align:center;color:#b6537e;margin:10px 0 28px;font-size:18px}
+.message{margin:30px auto 0;max-width:760px;min-height:120px;padding:25px;border-radius:20px;
+ border:1px solid rgba(255,190,140,.28);background:rgba(255,255,255,.6);text-align:center}
+.message:empty:after{content:"";}
+.heart{margin:25px auto 4px;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+ border:1px solid #d9988f;box-shadow:0 0 25px rgba(255,90,130,.25);font-size:28px;animation:pulse 1.7s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 42px rgba(255,90,130,.5)}}
+.footer{text-align:center;margin-top:22px;color:#a65c7e;font-size:12px;letter-spacing:2px}
+@media(max-width:700px){.photo:first-child{grid-column:span 2;max-width:55%;justify-self:center}}
+
+.floating{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float{position:absolute;font-size:22px;opacity:.7;animation:rise 8s linear infinite}
+.float:nth-child(1){left:8%;animation-delay:0s}.float:nth-child(2){left:25%;animation-delay:2s}
+.float:nth-child(3){left:48%;animation-delay:4s}.float:nth-child(4){left:70%;animation-delay:1s}
+.float:nth-child(5){left:88%;animation-delay:5s}
+@keyframes rise{0%{bottom:-50px;transform:translateX(0) scale(.8);opacity:0}20%{opacity:.8}100%{bottom:110%;transform:translateX(35px) rotate(20deg) scale(1.25);opacity:0}}
+.cake-wrap{display:flex;justify-content:center;margin:4px 0 18px;position:relative;z-index:2}
+.cake{font-size:76px;filter:drop-shadow(0 8px 16px rgba(210,70,130,.25));animation:cakeBounce 2.2s ease-in-out infinite}
+@keyframes cakeBounce{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+.message h2{margin:0 0 16px;color:#c94d88;font-size:clamp(22px,5vw,32px);font-weight:500}
+.message p{margin:12px auto;color:#66374c;line-height:1.8;font-size:16px;max-width:680px}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="stars"></div>
+<div class="floating"><span class="float">💗</span><span class="float">🌸</span><span class="float">💖</span><span class="float">✨</span><span class="float">💕</span></div><main class="wrap">
+<section class="card">
+<div class="kicker">A little surprise, just for you ♡</div>
+<h1>Happy Birthday</h1>
+<div class="name">Nafisa</div>
+<div class="subtitle">আমার অপ্সরা</div><div class="cake-wrap"><div class="cake">🎂</div></div>
+<div class="heart">♥</div>
+<div class="message" id="message">
+<h2>To my incredible Hayatim,</h2>
+<p>The more I look at you, the more I fall in love with your eyes. If you hadn't come into this world today, perhaps I would never have known what it feels like to fall for those eyes time and time again.</p>
+<p>I always wish for your happiness and well-being. May you achieve great success in life and stay happy forever. I continuously pray that Almighty Allah grants you continuous good health and strength.</p>
+</div>
+<div class="footer">Forever Yours • With All My Love ♡</div>
+</section>
+</main>
+<script>
+document.querySelector('.card').animate(
+  [{opacity:0,transform:'translateY(20px) scale(.98)'},{opacity:1,transform:'translateY(0) scale(1)'}],
+  {duration:1200,easing:'cubic-bezier(.2,.8,.2,1)',fill:'forwards'}
+);
+</script>
+</body>
+</html>
